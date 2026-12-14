@@ -9,7 +9,7 @@ env:
   LOCATION: westeurope
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: 7b024a3d-ee1d-4b6f-8d06-a9336e528191
-  WEBAPP-NAME: eshoponweb-webapp68319253
+  WEBAPP-NAME: eshoponweb-webapp68319313
 
 jobs:
   #Build, test and publish .net web project in repository
